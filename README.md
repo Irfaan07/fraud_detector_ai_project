@@ -106,6 +106,24 @@ fraud_detector_ai_project/
 3. **CSV format errors**: Ensure your CSV has the required columns
 4. **Port conflicts**: Change the port in `app.py` if 5000 is in use
 
+## 🚀 Deployment
+
+Ready to deploy your fraud detection system online? Check out our comprehensive [Deployment Guide](DEPLOYMENT.md) with multiple options:
+
+- **Heroku** (Recommended for beginners)
+- **Railway** (Modern platform) 
+- **Render** (Free web services)
+- **PythonAnywhere** (Python-focused)
+- **Docker** (Advanced deployments)
+
+### Quick Deploy Options:
+
+[![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/yourusername/fraud-detection-ai)
+
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new/template/fraud-detection-ai)
+
+**Live Demo**: [Your deployed app URL here]
+
 ## License
 
 This project is for educational and demonstration purposes.

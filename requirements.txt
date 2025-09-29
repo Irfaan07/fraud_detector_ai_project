@@ -7,3 +7,5 @@ shap==0.42.1
 fpdf2==2.7.4
 numpy==1.24.4
 seaborn==0.12.2
+gunicorn==21.2.0
+werkzeug==2.3.7
